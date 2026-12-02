@@ -30,12 +30,12 @@ Pages** so it has a real, publicly accessible URL.
    - Under **Source**, set the branch to **`main`** and the folder to **`/ (root)`**
    - Click **Save**
    - Wait ~1 minute, then GitHub shows your live URL at the top, e.g.:
-     `https://<your-username>.github.io/pin-manager-site/`
+     `https://onlinecarvan.github.io/pin-manager-site/`
 
 4. **Use it:** paste that URL + `/privacy-policy.html` into the
    **"Link to Privacy policy"** field of the Pinterest Connect App form.
    - Full privacy policy URL:
-     `https://<your-username>.github.io/pin-manager-site/privacy-policy.html`
+     `https://onlinecarvan.github.io/pin-manager-site/privacy-policy.html`
 
 ### Option B — Git command line (if you have git installed)
 
@@ -46,7 +46,7 @@ git add .
 git commit -m "Initial site"
 
 # add your GitHub remote (replace with your repo URL)
-git remote add origin https://github.com/<your-username>/pin-manager-site.git
+git remote add origin https://github.com/onlinecarvan/pin-manager-site.git
 git branch -M main
 git push -u origin main
 ```
