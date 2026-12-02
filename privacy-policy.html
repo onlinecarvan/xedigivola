@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Pin Manager Studio</title>
+<style>
+  :root {
+    --bg: #0f1115;
+    --card: #171a21;
+    --text: #e8eaed;
+    --muted: #9aa0a6;
+    --accent: #e60023;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+  }
+  header {
+    background: linear-gradient(135deg, #1a1d24, #20242e);
+    border-bottom: 1px solid #2a2f3a;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+  }
+  .logo { display:inline-flex; align-items:center; gap:.6rem; font-size:1.4rem; font-weight:700; }
+  .logo .dot { width:14px; height:14px; background:var(--accent); border-radius:50%; display:inline-block; }
+  header h1 { font-size: 1.9rem; margin-top: .6rem; }
+  main { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+  h2 { margin-top: 2rem; color: #fff; border-left: 3px solid var(--accent); padding-left: .7rem; }
+  p { color: var(--text); margin: .6rem 0; }
+  ul { color: var(--text); margin: .6rem 0 .6rem 1.4rem; }
+  a { color: #4285f4; }
+  .updated { color: var(--muted); font-size: .9rem; }
+  footer {
+    text-align: center; padding: 1.5rem; color: var(--muted);
+    font-size: .85rem; border-top: 1px solid #2a2f3a;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo"><span class="dot"></span> Pin Manager Studio</div>
+    <h1>Privacy Policy</h1>
+  </header>
+
+  <main>
+    <p class="updated">Last updated: December 2, 2026</p>
+
+    <p>This privacy policy describes how the owner of this app (the "App") handles data in connection with the Pinterest API integration used by the App.</p>
+
+    <h2>1. What data we access</h2>
+    <p>The App uses the Pinterest API to manage the user's own Pinterest account on the user's behalf. With the user's explicit authorization (OAuth consent), the App may access:</p>
+    <ul>
+      <li>Account information (username, profile details);</li>
+      <li>Board information (names, descriptions, pins the user creates);</li>
+      <li>The ability to create and schedule pins on the user's own boards.</li>
+    </ul>
+
+    <h2>2. How we use the data</h2>
+    <p>Data accessed through the Pinterest API is used solely to provide the App's features — creating, scheduling, and optimizing pins for the user's own account. The App does not sell or share this data with third parties.</p>
+
+    <h2>3. Authorization</h2>
+    <p>The App requests user consent through Pinterest's official OAuth flow. Access is granted only after the user explicitly authorizes the App, and can be revoked at any time from the user's Pinterest account settings or the Pinterest developer portal.</p>
+
+    <h2>4. Data storage</h2>
+    <p>Access tokens and refresh tokens are stored locally on the user's own device in a local configuration directory. The App does not transmit account credentials to any server other than Pinterest's official API endpoints.</p>
+
+    <h2>5. Data retention</h2>
+    <p>Tokens are kept only as long as needed to provide the service and are removed when the user revokes access or deletes the App's data.</p>
+
+    <h2>6. Contact</h2>
+    <p>For questions about this privacy policy, contact the App owner using the contact details provided when the App was registered.</p>
+  </main>
+
+  <footer>
+    Pin Manager Studio · <a href="index.html">Back to home</a>
+  </footer>
+</body>
+</html>
